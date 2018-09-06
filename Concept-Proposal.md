@@ -8,14 +8,7 @@ Identify and describe the domain will you be working in and the problem space wi
 exploring. Support and illustrate your description with sources and insights from the
 combined domain research and any relevant additional sources.
 
-The domain in which we will working in is behavioural change, with our problem space being the incidence of low self-esteem in children. According to research, self-esteem issues tend to peak in children from middle childhood through to early adolescence (Chaplin & John 2007). For this reason we chose to target our solution at six to ten year olds. Due to this young target audience, it makes sense to gamify the solution as about '87% of [Australian] kids aged six to ten play video games'. In regards to intervention mechanics, research suggests that 'exercise can improve [self-esteem]' (Ekeland, 2005). There are several reasons as to why this is the case such as; biochemical processes involving exercise, better perception of body image and a sense of accomplishment (Sani, 2016). Talk about caution when dealing with children targeted games and how social aspects can improve self esteem and why. 
-
-*need evidence/insights from research here
-
-*Why gamified is good for children - https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4307817/ 
-Why wearable is good for children
-Why children identify/empathise with a character/identity thing*
-
+The domain in which we will working in is behavioural change, with our problem space being the incidence of low self-esteem in children. According to research, self-esteem issues tend to peak in children from middle childhood through to early adolescence (Chaplin & John 2007). For this reason we chose to target our solution at six to ten year olds. Due to this young target audience, it makes sense to gamify the solution as about "87% of [Australian] kids aged six to ten play video games". In regards to intervention mechanics, research suggests that "exercise can improve [self-esteem]" (Ekeland, 2005). There are several reasons as to why this is the case such as; biochemical processes involving exercise, better perception of body image and a sense of accomplishment (Sani, 2016). Moreover, in relation to self-esteem, "Combining exercise, nature and social components in future initiatives may play a key role in managing and supporting recovery"(Barton, Griffin & Pretty, 2011). The team also investigated the wearable devices as a solution, this is partly due to general proficiency of children when given technology "kids today are more comfortable with technology than their parents" (Acton, 2017). Moreover, one article claims that wearables can "improve health outcomes for children" (Acton, 2017). Furthermore, the use of inanimate companions (such as teddy bears) was also investigated. Andrews states that "[inanimate] companions have a positive developmental impact on children and can help reduce anxiety as well as strengthen their ability to express themselves" (Andrews, 2004). Finally, the team researched goal-setting and reward systems to see how they effect children. According to Locke, goal setting is essentially linked to task performance. It states that specific and challenging goals along with appropriate feedback contribute to higher and better task performance (Locke, 1960). The concept of ‘appropriate feedback’ that Locke describes is also vital in motivation. According to Morin “reward systems can be one of the best ways to change a child's behavior… reward systems usually work fast [and] also work for children of all ages” (Morin, 2018). 
 
 
 ### Design Opportunity / Concept:
@@ -78,7 +71,16 @@ approach, team dynamics. Every opportunity is a risk, and every risk is an
 opportunity.
 * Responses - how others might respond to the project
 
-### Further References
+### Additional References
+Andrews, T. (2004). THE USE OF TEDDY BEARS TO HELP DEVELOP INTERPERSONAL CONTEXT TO PROMOTE INTRINSIC MOTIVATION. Retrieved from http://www.redalyc.org/pdf/447/44740212.pdf
+
+Anton, A. (2017). The Future of Kid's Wearables: More Than Just Tracking Devices. Retrieved from https://www.forbes.com/sites/annabelacton/2017/05/23/the-future-of-kids-wearables-more-than-just-tracking-devices/#236ae300298a
+
+Barton, J., Griffin, M., & Pretty, J. (2011). Exercise-, nature- and socially interactive-based initiatives improve mood and self-esteem in the clinical population. Retrieved from http://journals.sagepub.com/doi/10.1177/1757913910393862
+
 Sani, S. (2016). Physical activity and self-esteem: testing direct and indirect relationships associated with psychological and physical mechanisms. Retrieved from https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5068479/
 
 Should kids be playing video games? A look at the latest research. (2014). Retrieved from https://www.adelaidenow.com.au/lifestyle/parenting/should-kids-be-playing-video-games-a-look-at-the-latest-research/story-fnivsv6o-1227128377427?sv=3e75a3f89e667e434c733e90792d524f
+
+
+
