@@ -26,11 +26,11 @@ The first phase will consist of gathering initial user requirements through user
 
 ● Prototype & Evaluation (Week 10)
 
-This phase will include creating the screen mockups in Ionic and coding the core functionality of the wearable. This includes having the monster grow during exercise, working stats for the monster as well as a complete interface. Towards the end of this phase, we will conduct horizontal testing across the interface with the target audience again to discover any flaws in the design. 
+This phase will include creating the screen mockups in Ionic and coding the core functionality of the wearable. This includes having the monster grow during exercise, working stats for the monster as well as a complete interface. The design and layout for the prototypes will be based off domain research regarding how child-friendly design. Results from the user-testing may also influence this. Towards the end of this phase, we will conduct horizontal testing across the interface with the target audience again to discover any flaws in the design. 
 
 ● Iteration & Evaluation (Week 11 & 12)
 
-This phase will involve adding the social features to the game as well as iterating on the interface from the feedback we receive in our first testing session. The social features we want complete in this timeframe include, adding friends and battling with other people with the wearable. We also want to conduct a new testing session at the end of this phase to test out these new social features and see how the target audience would interact with each other. 
+This phase will involve adding the social features to the game as well as iterating on the interface from the feedback we receive in our first testing session. The social features we want complete in this timeframe include, adding friends and battling with other people with the wearable. The domain research relating to social aspects regarding children will be consulted heavily in this section. We also want to conduct a new testing session at the end of this phase to test out these new social features and see how the target audience would interact with each other. 
 
 ● Final Prototype (Week 13)
 
