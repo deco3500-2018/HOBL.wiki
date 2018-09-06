@@ -26,7 +26,7 @@ The first phase will consist of gathering initial user requirements through user
 
 ● Prototype & Evaluation (Week 10)
 
-This phase will include creating the screen mockups in Ionic and coding the core functionality of the wearable. This includes having the monster grow during exercise, working stats for the monster as well as a complete interface. The design and layout for the prototypes will be based off domain research regarding how child-friendly design. Results from the user-testing may also influence this. Towards the end of this phase, we will conduct horizontal testing across the interface with the target audience again to discover any flaws in the design. 
+This phase will include creating the screen mockups in Ionic and coding the core functionality of the wearable. This includes having the monster grow during exercise, working stats for the monster as well as a complete interface. The design and layout for the prototypes will be based off domain research regarding child-friendly design. Results from the user-testing may also influence this. Towards the end of this phase, we will conduct horizontal testing across the interface with the target audience again to discover any flaws in the design. 
 
 ● Iteration & Evaluation (Week 11 & 12)
 
