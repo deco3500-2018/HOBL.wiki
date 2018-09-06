@@ -33,7 +33,7 @@ This phase will involve adding the social features to the game as well as iterat
 
 ● Final Prototype (Week 13)
 
-During this final week we will ideally just be fixing bugs within the wearable as well as fixing any problems discovered during the previous user testing. 
+During this final week we will ideally just be fixing bugs within the wearable as well as fixing any problems discovered during the previous user testing. We will also be constructing any materials required for the showcase at the end of the semester.
 
 ### Team:
 Introduce the members of the team. Each team member should reflect on their strengths
