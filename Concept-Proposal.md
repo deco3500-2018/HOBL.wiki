@@ -11,12 +11,10 @@ As a result of analysing these insights, the team has chosen a social exercise a
 
 
 ### Design Opportunity / Concept:
-Outline the specific design opportunity you have chosen to explore and the rationale behind
-it. Support and illustrate your description with sources and insights from the combined
-domain research and any relevant additional sources. Define the project aims and audience
-and identify how your idea is different from and/or improves upon other current offerings.
-Identify areas of social & mobile theory that apply to, will inform your concept & approach.
-Connect your concept with select key papers from Domain Research.
+Through our research, we have found out that exercise is a huge factor in improving self-esteem among children as can be seen by Ekeland, “The results, based on 25 comparisons with participants aged 3–20 years, indicate that exercise can improve self-esteem” (Ekeland, 2005). Hence, the design opportunity that we had derived from our research is to create a wearable to motivate children to exercise more and thus improve their self-esteem. The solution is inspired by the Japanese wearable-game Tamagotchi. In a similar vein, this game would also be centred around a digital creature which can be seen as a pet. The game would be played on a wearable controller similar to Tamagotchi. As the child jogs, the creature will level up and may have several evolutions which serve as milestones. The exercise rate of the children would be tracked by the heart rate sensor incorporated in our wearable. 
+
+This game would have a big focus on social features such that the child can make friend with another children who also owns the device by simply shaking their hands or a high-five. It has stated that having friends is correlated with a sense of well being across the life span (Hartup, 1997), hence the social perspective of the wearable will greatly help the children in improving their self esteem too.  Also, if a child registers with their parent, there would be extra in-game rewards available. This could help in increasing the children’s interest on the wearable because according to Morin “reward systems can be one of the best ways to change a child's behavior… reward systems usually work fast [and] also work for children of all ages” (Morin, 2018). For the reason that we choose wearable as the form of our solution rather than having just a mobile application is because, carrying a smartphone device especially children at that age is actually a very tedious process. Hence, wearable will be a better approach as it is not as disruptive as a smartphone device while they exercise. 
+
 
 ### Plan of Work:
 Identify and describe the work to be done in order to achieve the project aims. This
@@ -80,6 +78,11 @@ Barton, J., Griffin, M., & Pretty, J. (2011). Exercise-, nature- and socially in
 Sani, S. (2016). Physical activity and self-esteem: testing direct and indirect relationships associated with psychological and physical mechanisms. Retrieved from https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5068479/
 
 Should kids be playing video games? A look at the latest research. (2014). Retrieved from https://www.adelaidenow.com.au/lifestyle/parenting/should-kids-be-playing-video-games-a-look-at-the-latest-research/story-fnivsv6o-1227128377427?sv=3e75a3f89e667e434c733e90792d524f
+
+Hartup, W. W., & Stevens, N. (1997). Friendships and adaptation in the life course. Retrieved from Psychological Bulletin, 121(3), 355-370.
+http://dx.doi.org/10.1037/0033-2909.121.3.355
+
+Morin, A. (2018). How to Create a Reward System for Kids That Works. Retrieved from https://www.verywellfamily.com/how-to-create-a-reward-system-for-kids-that-works-10
 
 
 
