@@ -77,14 +77,14 @@ Anton, A. (2017). The Future of Kid's Wearables: More Than Just Tracking Devices
 
 Barton, J., Griffin, M., & Pretty, J. (2011). Exercise-, nature- and socially interactive-based initiatives improve mood and self-esteem in the clinical population. Retrieved from http://journals.sagepub.com/doi/10.1177/1757913910393862
 
-Sani, S. (2016). Physical activity and self-esteem: testing direct and indirect relationships associated with psychological and physical mechanisms. Retrieved from https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5068479/
-
-Should kids be playing video games? A look at the latest research. (2014). Retrieved from https://www.adelaidenow.com.au/lifestyle/parenting/should-kids-be-playing-video-games-a-look-at-the-latest-research/story-fnivsv6o-1227128377427?sv=3e75a3f89e667e434c733e90792d524f
-
 Hartup, W. W., & Stevens, N. (1997). Friendships and adaptation in the life course. Retrieved from Psychological Bulletin, 121(3), 355-370.
 http://dx.doi.org/10.1037/0033-2909.121.3.355
 
 Morin, A. (2018). How to Create a Reward System for Kids That Works. Retrieved from https://www.verywellfamily.com/how-to-create-a-reward-system-for-kids-that-works-10
+
+Sani, S. (2016). Physical activity and self-esteem: testing direct and indirect relationships associated with psychological and physical mechanisms. Retrieved from https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5068479/
+
+Should kids be playing video games? A look at the latest research. (2014). Retrieved from https://www.adelaidenow.com.au/lifestyle/parenting/should-kids-be-playing-video-games-a-look-at-the-latest-research/story-fnivsv6o-1227128377427?sv=3e75a3f89e667e434c733e90792d524f
 
 
 
