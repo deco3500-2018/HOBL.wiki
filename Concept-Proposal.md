@@ -37,13 +37,6 @@ This phase will involve adding the social features to the game as well as iterat
 During this final week, we will ideally just be fixing bugs within the wearable as well as fixing any problems discovered during the previous user testing. We will also be constructing any materials required for the showcase at the end of the semester.
 
 ### Team:
-Introduce the members of the team. Each team member should reflect on their strengths
-and weaknesses and describe what they hope to achieve by working on the project. It is not necessary here to list out skills & capabilities; rather each team member should be
-considering their aspirations & goals for their learning through the project. It is important to
-note that a team member’s strengths should not necessarily define their role or duties. This
-project is a learning opportunity and duties in the team should be assigned on that basis, not
-on the existing strengths of each person. Every member of the team is expected to contribute to the implementation and development of the prototype.
-
 Our group includes 4 members, and each of everyone of us come from fairly different courses or majors. Therefore we have different kinds of skill sets and weakness. 
 
 * Alan's main strengths are; research gathering and testing, documentation and UX design. he is less proficient at programming and more so at designing. Although he will mostly work on tasks which align with his strengths, he also aims to utilise this project to further his programming and designing capabilities by working on implementation-based tasks. 
