@@ -52,7 +52,7 @@ on the existing strengths of each person. Every member of the team is expected t
 
 Our group includes of 4 members, and each of everyone of us come from fairly different courses or majors. Therefore we have different kinds of skill sets and weakness. 
 
-
+* Alan Brown: My main strengths are; research gathering and testing, documentation and UX design. I am less proficient at programming and more so at designing. Although I will mostly work on tasks which align to my strengths, I also aim to utilise this project to further my programming and designing capabilities by working on implementation-based tasks. 
 
 ### SCORE Analysis:
 The team should provide a SCORE analysis of the project and team. In conducting the
