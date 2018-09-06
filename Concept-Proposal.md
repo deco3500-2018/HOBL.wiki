@@ -19,28 +19,21 @@ The existing solution such as the Pokemon Go, or other exercising mobile applica
 
 
 ### Plan of Work:
-Identify and describe the work to be done in order to achieve the project aims. This
-description should break the project into phases and should identify and describe the
-methods and approaches to be used for each. Draw upon the domain research work to
-identify suitable methods for further investigations & evaluations. A possible breakdown for
-phases might be:
-* Initial Requirements & Design (Week 8)
-* Prototype & Evaluation (Week 10)
-* Iteration & Evaluation (Week 11 & 12)
-* Final Prototype (Week 13)
+● Initial Requirements & Design (Week 8)
 
-To assist you in generating a plan of work: You will be aiming to produce a
-proof-of-concept prototype at the end of the semester. A “proof-of-concept” prototype
-balances function and simulation in such a way as to enable users to fully understand the
-interactivity, purpose and usage of your solution. When considering your prototype, you
-should frame it according to what you want to learn about your domain/problem space. At
-the end of the semester, your prototype should have undergone at least one evaluation with
-the target audience prior to final delivery at the showcase. There are 2 stand-ups included in
-the assessment of the Design Prototype - these will take place in Week 9 and Week 11 and are
-intended to gauge the team progress. You consider utilising these as milestone deadlines in
-your planning.
+This phase will entail gathering the requirements for the wearable as well as designing all of its components. We will need to conduct interviews with the target audience to gather a set of features that they would be interested in as well as gathering information about how they might use the wearable. This includes how often they exercise, how they would want to interact with other players and how often they want to wear the wearable. Following this we will start prototyping the screen layouts and interactions between them. 
 
+● Prototype & Evaluation (Week 10)
 
+This phase will include creating the screen mockups in Ionic and coding the core functionality of the wearable. This includes having the monster grow during exercise, working stats for the monster as well as a complete interface. Towards the end of this phase we will conduct horizontal testing across the interface with the target audience again to discover any flaws in the design. 
+
+● Iteration & Evaluation (Week 11 & 12)
+
+This phase will involve adding the social features to the game as well as iterating on the interface from the feedback we receive in our first testing session. The social features we want complete in this timeframe include, adding friends and battling with other people with the wearable. We also want to conduct a new testing session at the end of this phase to test out these new social features and see how the target audience would interact with each other. 
+
+● Final Prototype (Week 13)
+
+During this final week we will ideally just be fixing bugs within the wearable as well as fixing any problems discovered during the previous user testing. 
 
 ### Team:
 Introduce the members of the team. Each team member should reflect on their strengths
