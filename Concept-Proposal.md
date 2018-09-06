@@ -19,6 +19,10 @@ The existing solution such as the Pokemon Go, or other exercising mobile applica
 
 
 ### Plan of Work:
+
+Phase one: Initial Requirements & Further Research
+The first phase will consist of gathering initial user requirements through user testing and more focused research. The user testing will consist of interviews with children within the target age and parents of these children. The participants will answer focused questions relating specifically to the proposed solution. This will be invaluable in making conceptual adjustments to the solution before actual production commences. Further research will also be conducted online into aspects of the domain and problem space which are more focused on our solution. This will be particularly important if our concept changes due to feedback from the aforementioned user-testing. 
+
 ● Initial Requirements & Design (Week 8)
 
 This phase will entail gathering the requirements for the wearable as well as designing all of its components. We will need to conduct interviews with the target audience to gather a set of features that they would be interested in as well as gathering information about how they might use the wearable. This includes how often they exercise, how they would want to interact with other players and how often they want to wear the wearable. Following this we will start prototyping the screen layouts and interactions between them. 
