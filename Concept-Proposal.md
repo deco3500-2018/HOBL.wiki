@@ -47,6 +47,7 @@ on the existing strengths of each person. Every member of the team is expected t
 Our group includes of 4 members, and each of everyone of us come from fairly different courses or majors. Therefore we have different kinds of skill sets and weakness. 
 
 * Alan Brown: My main strengths are; research gathering and testing, documentation and UX design. I am less proficient at programming and more so at designing. Although I will mostly work on tasks which align to my strengths, I also aim to utilise this project to further my programming and designing capabilities by working on implementation-based tasks. 
+* Ong Tee Han: My key strengths are on graphics designing as well as front-end development. I am not so great on researching existing papers and gather insights from the paper, hence I wish to further improve on my weakness in this project as well as utilising my strengths at its finest. 
 
 ### SCORE Analysis:
 The team should provide a SCORE analysis of the project and team. In conducting the
