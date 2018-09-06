@@ -8,7 +8,7 @@ Identify and describe the domain will you be working in and the problem space wi
 exploring. Support and illustrate your description with sources and insights from the
 combined domain research and any relevant additional sources.
 
-The domain in which we will working in is behavioural change, with our problem space being the incidence of low self-esteem in children. Particularly, we have identified the demographic of ages 6-10 as a key demographic in this space due to their 
+The domain in which we will working in is behavioural change, with our problem space being the incidence of low self-esteem in children. According to research, self-esteem issues tend to peak in children from middle childhood through to early adolescence (Chaplin & John 2007). For this reason we chose to target our solution at six to ten year olds. Due to this young target audience, it makes sense to gamify the solution as about '87% of [Australian] kids aged six to ten play video games'. In regards to intervention mechanics, research suggests that 'exercise can improve [self-esteem]' (Ekeland, 2005). There are several reasons as to why this is the case such as; biochemical processes involving exercise, better perception of body image and a sense of accomplishment (Sani, 2016). Talk about caution when dealing with children targeted games and how social aspects can improve self esteem and why. 
 
 *need evidence/insights from research here
 
@@ -77,3 +77,8 @@ effectively.
 approach, team dynamics. Every opportunity is a risk, and every risk is an
 opportunity.
 * Responses - how others might respond to the project
+
+### Further References
+Sani, S. (2016). Physical activity and self-esteem: testing direct and indirect relationships associated with psychological and physical mechanisms. Retrieved from https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5068479/
+
+Should kids be playing video games? A look at the latest research. (2014). Retrieved from https://www.adelaidenow.com.au/lifestyle/parenting/should-kids-be-playing-video-games-a-look-at-the-latest-research/story-fnivsv6o-1227128377427?sv=3e75a3f89e667e434c733e90792d524f
