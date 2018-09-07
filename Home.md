@@ -4,14 +4,14 @@ Welcome to the wiki for Monstero by Team HOBL. We will guide you through the con
 
 The development of low self-esteem in young children has become an emerging trend in current society. It is an issue that, left unaddressed, has negative consequences for the children in both their early and adult years. As a result, the purpose of this project is to design and develop a prototype of a solution to address this issue. To do this, it is planned to create a gamified wearable device to encourage and inspire children to improve their self-esteem through exercise and socialising. By the end of the semester, we hope to have advanced our understanding in this domain whilst improving our capabilities in technologies such as Ionic and Java. We also hope to have further developed our ability to collaborate and work within a design/development team.
 
-# Domain/Problem Space:
+### Domain/Problem Space:
 
 The domain in which we will work in is behavioural change, with our problem space being the incidence of low self-esteem in children. According to research, self-esteem issues tend to peak in children from middle childhood through to early adolescence (Chaplin & John 2007). For this reason, we chose to target our solution at six to ten-year-olds. Due to this young target audience, it makes sense to gamify the solution as about "87% of [Australian] kids aged six to ten play video games". In regards to intervention mechanics, research suggests that "exercise can improve [self-esteem]" (Ekeland, 2005). There are several reasons as to why this is the case such as; biochemical processes involving exercise, better perception of body image and a sense of accomplishment (Sani, 2016). Furthermore, in relation to self-esteem, "Combining exercise, nature and social components in future initiatives may play a key role in managing and supporting recovery"(Barton, Griffin & Pretty, 2011). The team also investigated the wearable devices as a solution, this is partly due to the general proficiency of children when given technology "kids today are more comfortable with technology than their parents" (Acton, 2017). Moreover, one article claims that wearables can "improve health outcomes for children" (Acton, 2017). Furthermore, the use of inanimate companions (such as teddy bears) was also investigated. Andrews states that "[inanimate] companions have a positive developmental impact on children and can help reduce anxiety as well as strengthen their ability to express themselves" (Andrews, 2004). Finally, the team researched goal-setting and reward systems to see how they affect children. According to Locke, goal setting is essentially linked to task performance. It states that specific and challenging goals along with appropriate feedback contribute to higher and better task performance (Locke, 1960). The concept of ‘appropriate feedback’ that Locke describes is also vital in motivation. According to Morin “reward systems can be one of the best ways to change a child's behaviour… reward systems usually work fast [and] also work for children of all ages” (Morin, 2018). 
 
 As a result of analysing these insights, the team has chosen a social exercise application as a solution. This will allow all of the mentioned aspects to be implemented succinctly into a gamified wearable experience. 
 
 
-# Design Opportunity / Concept:
+### Design Opportunity / Concept:
 Through our research, we have found out that exercise is a huge factor in improving self-esteem among children as can be seen by Ekeland, “The results, based on 25 comparisons with participants aged 3–20 years, indicate that exercise can improve self-esteem” (Ekeland, 2005). Hence, the design opportunity that we had derived from our research is to create a wearable to motivate children to exercise more and thus improve their self-esteem. The solution is inspired by the Japanese wearable-game Tamagotchi. In a similar vein, this game would also be centred around a digital creature which can be seen as a pet. The game would be played on a wearable controller similar to Tamagotchi. As the child jogs, the creature will level up and may have several evolutions which serve as milestones. The exercise rate of the children would be tracked by the heart rate sensor incorporated in our wearable. 
 
 This game would have a big focus on social features such that the child can make friend with another child who also owns the device by simply shaking their hands or a high-five. It has stated that having friends is correlated with a sense of well being across the lifespan (Hartup, 1997), hence the social perspective of the wearable will greatly help the children in improving their self-esteem too.  Also, if a child registers with their parent, there would be extra in-game rewards available. This could help in increasing the children’s interest in the wearable because according to Morin “reward systems can be one of the best ways to change a child's behaviour… reward systems usually work fast [and] also work for children of all ages” (Morin, 2018). 
@@ -19,7 +19,7 @@ This game would have a big focus on social features such that the child can make
 The existing solution such as the Pokemon Go, or other exercising mobile application is all based on a smartphone device, however, bringing a smartphone around while exercising especially for children at that age is actually very unrealistic and tedious process, hence we had decided to have a light wearable rather than just making a mobile application. Although there are others fitness band available in the market, it is actually inclined towards adults, as children are often not attracted by the statistical data that they provide, a creature like implementation that we aim to achieve will be a better approach in motivating them to exercise. e they exercise. 
 
 
-# Plan of Work:
+### Plan of Work:
 
 ● Initial Requirements & Design (Week 8)
 
@@ -46,20 +46,39 @@ Our group includes 4 members, and each of everyone of us come from fairly differ
 * Harrison's main strength is that he is knowledgeable in both designing and programming so he can help pick up any slack in the team whenever it is needed. His main weakness would be that he tends to leave things to the last minute so he will have to make a conscious effort to keep up with the workload of the other group members. Harrison hopes to gain more experience in front end development and work on developing good prototyping skills, particularly within surveys and interviews. 
 
 ### SCORE Analysis:
-The team should provide a SCORE analysis of the project and team. In conducting the
-analysis, you should be answering the question “What do we need to have this project
-succeed?” and should consider:
-* Strengths within the team - in skills, knowledge, experience, access, attitudes, work
-ethic. This should look beyond the technical and design skills of the team. You are
-not your ability to code well in a particular language.
-* Strengths around the project concept - ie. access to resources, user groups.
-* Challenges within the team - what might prevent the team working together
-effectively.
-* Challenges around the project - concept, domain, access etc
-* Options - what opportunities & risks exist in the project concept, project workload or
-approach, team dynamics. Every opportunity is a risk, and every risk is an
-opportunity.
-* Responses - how others might respond to the project
+####Team
+The team is highly skilled in a wide variety of coding languages that we can leverage to develop the prototype. Having this wide pool of skills also provides flexibility in the development stage, allowing us to pivot and change technologies whenever necessary. Relevant technologies that the team has experience with  include: Java, Ionic 3, HTML/CSS, Javascript  
+The team has also exhibited a strong work ethic to date, having also developed a strong working and personal relationships. As a result, our team has excellent cohesion and efficiency, and are well equipped to deal with any obstacles. 
+Team HOBL’s members come from a wide variety of backgrounds, with a mix of international and domestic students. As a result, we are able to tackle issues from many different perspectives and have different ideas to bring to the table. 
+In terms of knowledge, the team has a strong background in HCI and UI/UX design, with every member having experience in this area. This is highly useful in this project, as we look to take a user-centric approach to the device’s design.
+
+####Concept
+A key strength of the concept is that we are leveraging ideas with strong academic backing in our design. Particularly, the concept of exercise is proven to improve children’s self-esteem mean that should we be successful in motivating children to use our device, there will likely be strong positive outcomes.
+Having chosen to explore a physical computing solution, this means we will have expert guidance through the course’s tutors as they all have strong backgrounds in this realm.
+For the development of the prototype, we have chosen to build a mobile app in Ionic. This framework is open-source and accessible on our personal computers, meaning that it has no cost and low hardware requirements, as well as having extensive online resources to assist development.
+
+####Challenges
+#####Team
+A key challenge for our team is the balance of workload with other courses. With a majority of us in the final stages of our degrees, it is expected that at times we may be faced with excessive workloads. This may hinder our ability to work cohesively and requires careful planning to manage.
+Ensuring that the team stays productive and maintains communication
+Concept
+Given the inherent nature of designing for children, gaining access to work with children or associated people like teachers or parents may be difficult.
+Choosing to create an app as a prototype to emulate a wearable may have limitations relating to the size and shape, particularly because it should fit on children’s arms.
+
+####Options
+Opportunity to make a difference in the domain and potentially having real positive change. This is also a risk, as introducing this technology may have unforeseen consequences as children may be hard to understand
+Opportunity for group members to develop new skills in areas they are not familiar with. This is also a risk, as developing outside our skill set could be detrimental to the development of the project
+The team has the opportunity to put a high amount of work into this project, but this comes with the risk of overloading members with too much work.
+
+####Response
+A school or after-school care program could see this project and look to adopt it for their students in order to address low-self esteem
+At the showcase, students and other guests may have a positive reaction to it, potentially empathising with it due to their own or children’s experiences
+External parties may see the project as more suited for addressing the exercise issue rather than self-esteem
+
+####Effectiveness
+For the project to be considered effective, the final prototype should be evaluated with users to analyse its ability to encourage exercise and facilitate social interactions
+For the project to be successful, the prototype should be subtle enough that the intended users aren’t aware of its purpose - rather they should just view it as a new watch or toy
+If successful in finishing the project, the effectiveness of the intended design will be decided by how well children adapt and utilize the device.
 
 ### Additional References
 Andrews, T. (2004). THE USE OF TEDDY BEARS TO HELP DEVELOP INTERPERSONAL CONTEXT TO PROMOTE INTRINSIC MOTIVATION. Retrieved from http://www.redalyc.org/pdf/447/44740212.pdf
