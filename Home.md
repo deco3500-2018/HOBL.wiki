@@ -46,36 +46,36 @@ Our group includes 4 members, and each of everyone of us come from fairly differ
 * Harrison's main strength is that he is knowledgeable in both designing and programming so he can help pick up any slack in the team whenever it is needed. His main weakness would be that he tends to leave things to the last minute so he will have to make a conscious effort to keep up with the workload of the other group members. Harrison hopes to gain more experience in front end development and work on developing good prototyping skills, particularly within surveys and interviews. 
 
 ## SCORE Analysis:
-###Team
+### Team
 The team is highly skilled in a wide variety of coding languages that we can leverage to develop the prototype. Having this wide pool of skills also provides flexibility in the development stage, allowing us to pivot and change technologies whenever necessary. Relevant technologies that the team has experience with  include: Java, Ionic 3, HTML/CSS, Javascript  
 The team has also exhibited a strong work ethic to date, having also developed a strong working and personal relationships. As a result, our team has excellent cohesion and efficiency, and are well equipped to deal with any obstacles. 
 Team HOBL’s members come from a wide variety of backgrounds, with a mix of international and domestic students. As a result, we are able to tackle issues from many different perspectives and have different ideas to bring to the table. 
 In terms of knowledge, the team has a strong background in HCI and UI/UX design, with every member having experience in this area. This is highly useful in this project, as we look to take a user-centric approach to the device’s design.
 
-###Concept
+### Concept
 A key strength of the concept is that we are leveraging ideas with strong academic backing in our design. Particularly, the concept of exercise is proven to improve children’s self-esteem mean that should we be successful in motivating children to use our device, there will likely be strong positive outcomes.
 Having chosen to explore a physical computing solution, this means we will have expert guidance through the course’s tutors as they all have strong backgrounds in this realm.
 For the development of the prototype, we have chosen to build a mobile app in Ionic. This framework is open-source and accessible on our personal computers, meaning that it has no cost and low hardware requirements, as well as having extensive online resources to assist development.
 
-###Challenges
-###Team
+### Challenges
+### Team
 A key challenge for our team is the balance of workload with other courses. With a majority of us in the final stages of our degrees, it is expected that at times we may be faced with excessive workloads. This may hinder our ability to work cohesively and requires careful planning to manage.
 Ensuring that the team stays productive and maintains communication
-###Concept
+### Concept
 Given the inherent nature of designing for children, gaining access to work with children or associated people like teachers or parents may be difficult.
 Choosing to create an app as a prototype to emulate a wearable may have limitations relating to the size and shape, particularly because it should fit on children’s arms.
 
-###Options
+### Options
 Opportunity to make a difference in the domain and potentially having real positive change. This is also a risk, as introducing this technology may have unforeseen consequences as children may be hard to understand
 Opportunity for group members to develop new skills in areas they are not familiar with. This is also a risk, as developing outside our skill set could be detrimental to the development of the project
 The team has the opportunity to put a high amount of work into this project, but this comes with the risk of overloading members with too much work.
 
-###Response
+### Response
 A school or after-school care program could see this project and look to adopt it for their students in order to address low-self esteem
 At the showcase, students and other guests may have a positive reaction to it, potentially empathising with it due to their own or children’s experiences
 External parties may see the project as more suited for addressing the exercise issue rather than self-esteem
 
-###Effectiveness
+### Effectiveness
 For the project to be considered effective, the final prototype should be evaluated with users to analyse its ability to encourage exercise and facilitate social interactions
 For the project to be successful, the prototype should be subtle enough that the intended users aren’t aware of its purpose - rather they should just view it as a new watch or toy
 If successful in finishing the project, the effectiveness of the intended design will be decided by how well children adapt and utilize the device.
