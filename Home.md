@@ -46,13 +46,15 @@ Our group includes 4 members, and each of everyone of us come from fairly differ
 * Harrison's main strength is that he is knowledgeable in both designing and programming so he can help pick up any slack in the team whenever it is needed. His main weakness would be that he tends to leave things to the last minute so he will have to make a conscious effort to keep up with the workload of the other group members. Harrison hopes to gain more experience in front end development and work on developing good prototyping skills, particularly within surveys and interviews. 
 
 ## SCORE Analysis:
-### Team
+
+### Strengths
+_Team_
 * The team is highly skilled in a wide variety of coding languages that we can leverage to develop the prototype. Having this wide pool of skills also provides flexibility in the development stage, allowing us to pivot and change technologies whenever necessary. Relevant technologies that the team has experience with  include: Java, Ionic 3, HTML/CSS, Javascript  
 * The team has also exhibited a strong work ethic to date, having also developed a strong working and personal relationships. As a result, our team has excellent cohesion and efficiency, and are well equipped to deal with any obstacles. 
 * Team HOBL’s members come from a wide variety of backgrounds, with a mix of international and domestic students. As a result, we are able to tackle issues from many different perspectives and have different ideas to bring to the table. 
-* In terms of knowledge, the team has a strong background in HCI and UI/UX design, with every member having experience in this area. This is highly useful in this project, as we look to take a user-centric approach to the device’s design.
+* In terms of knowledge, the team has a strong background in HCI and UI/UX design, with every member having experience in this area. This is highly useful in this project, as we look to take a user-centric approach to the device’s 
 
-### Concept
+_Concept_
 * A key strength of the concept is that we are leveraging ideas with strong academic backing in our design. Particularly, the concept of exercise is proven to improve children’s self-esteem mean that should we be successful in motivating children to use our device, there will likely be strong positive outcomes.
 * Having chosen to explore a physical computing solution, this means we will have expert guidance through the course’s tutors as they all have strong backgrounds in this realm.
 * For the development of the prototype, we have chosen to build a mobile app in Ionic. This framework is open-source and accessible on our personal computers, meaning that it has no cost and low hardware requirements, as well as having extensive online resources to assist development.
