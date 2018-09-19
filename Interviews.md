@@ -1,6 +1,8 @@
 Interview One
+
 What attracts children the most? (incentives)
 In the classroom:
+
 Mainly use positive praise within a teaching environment. I also use a chart with different level and the children climb up the levels with good behaviour. Once they reach the top they receive a reward (sticker/movie). 
 Outside:
 Kids really like to be recognized among their peers. Like to do tasks in order to have their name put in a draw to receive a prize at assembly. They only get a pen or something but they more enjoy getting their name called in front of everyone.  
