@@ -29,10 +29,20 @@ Kids questionnaires:
 * What’s your top 3 favourite toys?
 * What games do you play, either on the playstation/phone or outside? (Fortnite, football, tag)
 * What outdoor games do you like the most?
-* When you play your favorite games? What bits do you like the best?
+* When you play your favourite games? What bits do you like the best?
 * What do you do during lunch breaks at school?
 * Do you prefer to play with friends or by yourself?
 * Name three things that make you happy?
 * What rewards do you like to get when you win something?
 * If your friend was having a bad day what would you do to cheer them up?
 * When you see your best friend at school, how do you greet each other? (Hug, hi-five, handshake)
+
+Prototype base interview:
+
+* Is the device interesting to play with?
+* If you can add one thing to the app what would you add?
+* Do you like the monster?
+(Physical Side)
+* (After running around) Do you feel uncomfortable to run around with the watch?
+* Is it heavy?
+
