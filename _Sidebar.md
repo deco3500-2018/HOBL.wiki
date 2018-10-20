@@ -1,8 +1,8 @@
 ***
 #### The Wiki
-###### [Home](Home)
-###### [Background Research](Background-Research)
-###### [Design Brainstorm](Design-Brainstorm)
+* [Home](Home)
+* [Background Research](Background-Research)
+* [Design Brainstorm](Design-Brainstorm)
 
 ***
 #### Data Collection
