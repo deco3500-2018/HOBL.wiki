@@ -1,14 +1,12 @@
+**** Children's self-esteem issues:
+
 Why some kids face low self esteem: Social pressure Appearance Results Life satisfaction easier Social plays a big part Accompanied https://www.simplypsychology.org/Erik-Erikson.html
 
 It is at this stage that the child’s peer group will gain greater significance and will become a major source of the child’s self-esteem. The child now feels the need to win approval by demonstrating specific competencies that are valued by society and begin to develop a sense of pride in their accomplishments. Self determination theory Autonomy Competence Relatedness Will help the kids to motivate themselves to improves rather than just being “forced” by the incentives of the game. Developmental psychology http://selfdeterminationtheory.org/ https://selfdeterminationtheory.org/SDT/documents/2000_RyanDeci_SDT.pdf
 
-Kids wearables go well beyond merely monitoring heart rate and motion. They have the power to fundamentally shape a child’s relationship with health and wellbeing, and the ecosystem surrounding them... Child wearables playfully incentivize wellness, in a bid to develop long-term, sustainable healthy habits. And it’s more than just exercise. Kid wearables can incentivize drinking water, brushing teeth, sleeping well and healthy eating. Such early intervention is proven to be effective.
-https://www.sciencedirect.com/science/article/pii/S1878929317300786
-
 The relation between peer social status and selfesteem
 in middle childhood 
 http://lup.lub.lu.se/luur/download?func=downloadFile&recordOId=3437755&fileOId=3437767
-
 The result from the analysis of the combined high status and low status groups on total
 self-esteem showed that the high status group scored significantly higher on self-esteem than
 the low status group. The comparison of the high status and the low status groups produced a
@@ -23,3 +21,9 @@ seem to be better off psychologically, the child starts to question its own capa
 This can in turn lead to low self-esteem. Low status children might find themselves on
 different levels compared to their high status peers, and that could contribute to the
 differences in self-esteem between the different status groups
+
+
+**** Benefits of children using wearable devices:
+
+Kids wearables go well beyond merely monitoring heart rate and motion. They have the power to fundamentally shape a child’s relationship with health and wellbeing, and the ecosystem surrounding them... Child wearables playfully incentivize wellness, in a bid to develop long-term, sustainable healthy habits. And it’s more than just exercise. Kid wearables can incentivize drinking water, brushing teeth, sleeping well and healthy eating. Such early intervention is proven to be effective.
+https://www.sciencedirect.com/science/article/pii/S1878929317300786
