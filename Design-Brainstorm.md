@@ -1,83 +1,43 @@
-Options for Prototype
+### Options for Prototype Creation and Design
 
-PhoneGap
-Ionic Framework
-NodeJs
-Firebase
+* PhoneGap
+* Ionic Framework
+* NodeJs
+* Firebase
+* Marvelapp
 
-Interface
- Marvelapp
+#### Interview 
+* Teaching teams
+* Children (may require blue card?)
+* Parents
 
-Interview 
-Teaching teams or parents
-We maybe require blue card to interview kids them
+#### Specifics
+* Wearable 
+* Social or Individual
+* Just jogging or any exercise
+* Screen size? Same as apple smartwatch?
+* Monsters or animals?
 
-Wearable prototype, wear os
-Social or individual 
+#### Interaction
+* Creature interaction (how does it interact with user)
+* Activity tracker (track using accelerometer?)
+* Social Perspective 
+* Friend interaction?  (maybe friend's monster can interact with user's monster)
+* Levelling up interaction?
 
+#### Features
+* Monster move/dance with more friends
+* Special dance moves depending on evolution
+* Different branches of monster (can evolve in different ways depending on certain circumstances)
+* Best friends - extra interactions
+* Task based (eg: run 1km today for new dance)
+* Connect with friends using a movement (high five/handshake (maybe special handshake for each friend))
+* Find an object together (with friends)
+* Treasure hunt with different hints
+* Creature battles
+* Creature accessories (depending on number of friends?)
+* Creature reactions (shake wearable makes monster dizzy)
 
-Interaction
-Creature interaction
-Activity tracker
-Social Perspective
-Nfc make frens
-
-
-
-All Features
-Monster move with more frens
-More stripes
-Special dance move
-Different branches of monster
-Exercise
-To grow monster
-Reaching the key  before they can change it
-Connected
-Best friends change interaction to achieve other stuff
-Small groups might be better
-Task based
-Everyone connect together
-Vibrations light
-Signify where to go
-Find an object together
-Treasure hunt
-Different hints
-
-
-Microsoft kinect
-Arduino 
-Relate back to how it help
-Getting information how they connect, how they learn together, how they play together
-See how it interacts in wearables
-Different forms - what they bring everyday, what they use at all times
-How they exercise
-Build the interaction on top of how teacher interacts with children
-
-
-
-Kids behaviour
-How they react in the class
-
-Why some kids face low self esteem:
-Social pressure
-Appearance
-Results
-Life satisfaction easier
-Social plays a big part
-Accompanied 
-https://www.simplypsychology.org/Erik-Erikson.html
-
-It is at this stage that the child’s peer group will gain greater significance and will become a major source of the child’s self-esteem. The child now feels the need to win approval by demonstrating specific competencies that are valued by society and begin to develop a sense of pride in their accomplishments.
-Self determination theory
-Autonomy 
-Competence
-Relatedness 
-Will help the kids to motivate themselves to improves rather than just being “forced” by the incentives of the game. 
-Developmental psychology
-http://selfdeterminationtheory.org/
-https://selfdeterminationtheory.org/SDT/documents/2000_RyanDeci_SDT.pdf
-
-Build question upon the reads, change features base on that
 
 
 
