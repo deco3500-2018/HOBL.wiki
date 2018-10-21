@@ -13,14 +13,12 @@ Questions for interview - teaching team:
 * Is there special ways of them interacting with each other?
 * When is the time where they like to be alone/ be accompanied?
 * What makes them happy?
-
-
-Kids behaviour
-How they react in the class
+* How do they act in class?
 
 Parents interview
-Do you spend time with your kids
-Do you prefer spending time with your kids or letting them play angry bird
+
+* Do you spend a lot of time with your kids?
+* Do you prefer spending time with your kids or letting them do their own thing?
 
 Kids questionnaires:
 
