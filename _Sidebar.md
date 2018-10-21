@@ -1,7 +1,7 @@
 ***
 ### The Wiki
 * [Home](Home)
-* [Background Research](Research)
+* [Research](Research)
 * [Design Brainstorm](Design-Brainstorm)
 
 ***
