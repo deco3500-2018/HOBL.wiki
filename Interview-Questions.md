@@ -1,6 +1,6 @@
 As a team we came up with an assortment of possible questions to be used for interviewing purposes. However, not all questions will be used.
 
-Questions for interview - teaching team:
+#### Questions for interview - teaching team:
 
 * Don’t talk about the solution before the interviews?
 * What attracts children the most? (incentives)
@@ -15,12 +15,12 @@ Questions for interview - teaching team:
 * What makes them happy?
 * How do they act in class?
 
-Parents interview
+#### Parents interview
 
 * Do you spend a lot of time with your kids?
 * Do you prefer spending time with your kids or letting them do their own thing?
 
-Kids questionnaires:
+#### Kids questionnaires:
 
 * Do you, or any of your friends have a phone/ipad/ipod?
 * Do you, or any of your friends wear a watch?
@@ -35,7 +35,7 @@ Kids questionnaires:
 * If your friend was having a bad day what would you do to cheer them up?
 * When you see your best friend at school, how do you greet each other? (Hug, hi-five, handshake)
 
-Prototype base interview:
+#### Prototype base interview:
 
 * Is the device interesting to play with?
 * If you can add one thing to the app what would you add?
