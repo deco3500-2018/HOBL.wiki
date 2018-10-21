@@ -1,4 +1,4 @@
-****Children's self-esteem issues:
+#### Children's self-esteem issues:
 
 Why some kids face low self esteem: Social pressure Appearance Results Life satisfaction easier Social plays a big part Accompanied https://www.simplypsychology.org/Erik-Erikson.html
 
@@ -23,7 +23,7 @@ different levels compared to their high status peers, and that could contribute 
 differences in self-esteem between the different status groups
 
 
-****Benefits of children using wearable devices:
+#### Benefits of children using wearable devices:
 
 Kids wearables go well beyond merely monitoring heart rate and motion. They have the power to fundamentally shape a child’s relationship with health and wellbeing, and the ecosystem surrounding them... Child wearables playfully incentivize wellness, in a bid to develop long-term, sustainable healthy habits. And it’s more than just exercise. Kid wearables can incentivize drinking water, brushing teeth, sleeping well and healthy eating. Such early intervention is proven to be effective.
 https://www.sciencedirect.com/science/article/pii/S1878929317300786
