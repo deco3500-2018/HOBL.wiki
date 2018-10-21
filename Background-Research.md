@@ -1,6 +1,6 @@
-#### Children's self-esteem issues:
+#### Self-esteem:
 
-Why some kids face low self esteem: Social pressure Appearance Results Life satisfaction easier Social plays a big part Accompanied https://www.simplypsychology.org/Erik-Erikson.html
+One of the primary insights gathered is how lower self-esteem is a primary indicator of materialism in children and how the two concepts are very directly related. This can be seen in the domain research “inducing high self-esteem decreases expressions of materialism [and] ... reduces materialism among adolescents so dramatically that age differences in materialism disappear”
 
 It is at this stage that the child’s peer group will gain greater significance and will become a major source of the child’s self-esteem. The child now feels the need to win approval by demonstrating specific competencies that are valued by society and begin to develop a sense of pride in their accomplishments. Self determination theory Autonomy Competence Relatedness Will help the kids to motivate themselves to improves rather than just being “forced” by the incentives of the game. Developmental psychology http://selfdeterminationtheory.org/ https://selfdeterminationtheory.org/SDT/documents/2000_RyanDeci_SDT.pdf
 
@@ -23,7 +23,7 @@ different levels compared to their high status peers, and that could contribute 
 differences in self-esteem between the different status groups
 
 
-#### Benefits of children using wearable devices:
+#### Wearable devices:
 
 Kids wearables go well beyond merely monitoring heart rate and motion. They have the power to fundamentally shape a child’s relationship with health and wellbeing, and the ecosystem surrounding them... Child wearables playfully incentivize wellness, in a bid to develop long-term, sustainable healthy habits. And it’s more than just exercise. Kid wearables can incentivize drinking water, brushing teeth, sleeping well and healthy eating. Such early intervention is proven to be effective.
 https://www.sciencedirect.com/science/article/pii/S1878929317300786
