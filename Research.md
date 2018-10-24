@@ -1,4 +1,4 @@
-#### Materialism, Self-esteem and exercise:
+### Materialism, Self-esteem and exercise:
 
 Materialism was originally the main focus of the domain space. Unfortunately, materialism was far too wide of a topic to design a solution for. This following excerpt provides a strong link between materialism and self-esteem from a peer-reviewed source. 
 “Inducing high self-esteem decreases expressions of materialism [and] ... reduces materialism among adolescents so dramatically that age differences in materialism disappear” (Chaplin & John, 2007).
@@ -29,13 +29,13 @@ different levels compared to their high status peers, and that could contribute 
 differences in self-esteem between the different status groups
 
 
-#### Wearable devices:
+### Wearable devices:
 
 This excerpt shows how wearables can have a positive effect on many aspects of child life. 
 "Kids wearables go well beyond merely monitoring heart rate and motion. They have the power to fundamentally shape a child’s relationship with health and wellbeing, and the ecosystem surrounding them... Child wearables playfully incentivize wellness, in a bid to develop long-term, sustainable healthy habits. And it’s more than just exercise. Kid wearables can incentivize drinking water, brushing teeth, sleeping well and healthy eating. Such early intervention is proven to be effective."
 https://www.sciencedirect.com/science/article/pii/S1878929317300786
 
-#### Gamification, Reward Systems and Companions:
+### Gamification, Reward Systems and Companions:
 
 This statistic shows that the vast majority of children play video games and gamification is therefore an appropriate option when designing the solution. 
 91% of children between the ages of 3-17 play video games
@@ -46,7 +46,7 @@ The next two sources corroborate with each other, explaining how reward-based sy
 This source shows how inanimate companions (specifically teddy bears) can effect children's mental state in various positive ways. 
 "[inanimate] companions have a positive developmental impact on children and can help reduce anxiety as well as strengthen their ability to express themselves” [5]
 
-#### Social Technology Principles
+### Social Technology Principles
 
 While designing the solution, it is important that social and mobile principles are taken into account. The following list of CSCW principles relate especially to our domain.
 
