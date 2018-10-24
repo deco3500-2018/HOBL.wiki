@@ -68,4 +68,17 @@ This is a hugely important aspect of the design. Instead of directing the user h
 
 http://www.sis.pitt.edu/spring/cas/node24.html
 
+The team also investigated ubiquitous computing principles, the following list of principles come from Mark Weiser.
+
+* The purpose of a computer is to help you do something else.
+
+* The best computer is a quiet, invisible servant.
+This notion has been incorporated into our design as our system simply tracks movement and displays it in an unconventional way. It does not distract the user or require any explicit attention
+
+* The more you can do by intuition the smarter you are; the computer should extend your unconscious.
+
+* Technology should create calm.
+As stated above, the technology does not distract the user, it is only used at the user's disgression.
+
+
 
