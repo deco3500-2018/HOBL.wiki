@@ -46,6 +46,26 @@ The next two sources corroborate with each other, explaining how reward-based sy
 This source shows how inanimate companions (specifically teddy bears) can effect children's mental state in various positive ways. 
 "[inanimate] companions have a positive developmental impact on children and can help reduce anxiety as well as strengthen their ability to express themselves” [5]
 
+#### Social Technology Principles
 
+While designing the solution, it is important that social and mobile principles are taken into account. The following list of CSCW principles relate especially to our domain.
+
+"Transparency: Systems that provide supports that tend to be transparent will be more readily accepted than those that are opaque. This is to suggest that the user will accept system supports that they believe they understand. If they believe that things are going on that they don't understand, they will resist. Thus every effort should be made to make the process apparent to the user at a level that makes sense to the user."
+
+Transparency is especially important when dealing with children who are much more likely to not understand certain aspects of the design.
+
+Personal preferences: Just as we have found the need to allow users to tailor personal productivity software to their own preferences, so it is important that we allow users to tailor group ware to their own preferences. This can be as simple as allowing alternative signature blocks for email or as complex as adjusting the nature of agents that serve as alter egos for individuals in groupware situations. It may be that your meeting scheduling agent has a sense of humor and mine is fully task oriented.
+
+Personal preference is also an important aspect of the design. Users will be given personal preference when choosing which accessories they want their monster to wear
+
+Alternative presentation formats: Visualization is increasingly important as a mechanism for presenting large data sets in a way that makes it easier for humans to see pattern in the data. CSCW tends to provide such large data sets and it is critical that CSCW systems make effective use of these alternative formats
+
+Alternative presentation formats are important especially for children who are more likely to get uninterested or perhaps not even understand one of the presentation formats. In our game, most features are presented both visually and textually. 
+
+Privates and generals: This principle suggests that where agents and processes exist in the system, services will be more easily accepted than directives. Software in service of the human actor will be more easily accepted than software controlling the human actors.
+
+This is a hugely important aspect of the design. Instead of directing the user how much exercise to do and when they should do it, the user is instead given complete autonomy and the system simply augments their experience. 
+
+http://www.sis.pitt.edu/spring/cas/node24.html
 
 
