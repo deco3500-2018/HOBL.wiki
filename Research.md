@@ -77,3 +77,36 @@ As stated above, the technology does not distract the user, it is only used at t
 
 
 
+
+References
+[1]L. Chaplin and D. John, "Growing up in a Material World: Age Differences in Materialism in Children and Adolescents", Journal of Consumer Research, vol. 34, no. 4, pp. 480-493, 2007.
+
+[2]E. Ekeland, "Can exercise improve self esteem in children and young people? A systematic review of randomised controlled trials * Commentary", British Journal of Sports Medicine, vol. 39, no. 11, pp. 792-798, 2005.
+
+[3]The Mental Health of Children and Adolescents. Australian Government, 2018.
+
+[4]E. Sveningsson, "The relation between peer social status and selfesteem in middle childhood", Lund University, 2018. [Online]. Available: https://www.lunduniversity.lu.se. [Accessed: 14- Oct- 2018].
+
+[5]T. Andrews, "THE USE OF TEDDY BEARS TO HELP DEVELOP INTERPERSONAL CONTEXT TO PROMOTE INTRINSIC MOTIVATION", Redalyc, 2004. [Online]. Available: http://www.redalyc.org/pdf/447/44740212.pdf. [Accessed: 14- Oct- 2018].
+
+[6]J. Van Camp, "91 percent of kids play video games, says study", Digital Trends, 2018. [Online]. Available: https://www.digitaltrends.com/computing/91-percent-of-kids-play-video-games-says-study/. [Accessed: 14- Oct- 2018].
+
+[7]"Locke's Goal Setting Theory", The University of Utah. [Online]. Available: https://go.utah.edu. [Accessed: 14- Oct- 2018].
+
+[8]A. Morin, "How to Create a Reward System for Kids", Very Well Family, 2018. [Online]. Available: https://www.verywellfamily.com/how-to-create-a-reward-system-for-kids-that-works-1094752. [Accessed: 14- Oct- 2018].
+
+[9]B. Garcia, S. Chu, B. Nam and C. Banigan, "Wearables for Learning", Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems - CHI '18, 2018.
+
+[10]V. Sharma and J. Mavi, "Self-Esteem and Performance on Word Tasks", The Journal of Social Psychology, vol. 141, no. 6, pp. 723-729, 2001.
+
+[11]G. Tomé, M. Matos, C. Simões, J. Diniz and I. Camacho, "How Can Peer Group Influence the Behavior of Adolescents: Explanatory Model", Global Journal of Health Science, vol. 4, no. 2, 2012.
+
+[12]D. Nesdale and H. Pelyhe, "Effects of experimentally induced peer-group rejection and out-group ethnicity on children's anxiety, self-esteem, and in-group and out-group attitudes", European Journal of Developmental Psychology, vol. 6, no. 3, pp. 294-317, 2009.
+
+[13]K. Bagot, S. Matthews, M. Mason, L. Squeglia, J. Fowler, K. Gray, M. Herting, A. May, I. Colrain, J. Godino, S. Tapert, S. Brown and K. Patrick, "Current, future and potential use of mobile and wearable technologies and social media data in the ABCD study to increase understanding of contributors to child health", Developmental Cognitive Neuroscience, vol. 32, pp. 121-129, 2018.
+
+[14]M. Spring, "Principles for CSCW Design", Sis.pitt.edu, 1997. [Online]. Available: http://www.sis.pitt.edu/spring/cas/node24.html. [Accessed: 16- Oct- 2018].
+
+[15]M. Weiser, "The Computer for the 21st Century", Ics.uci.edu, 1991. [Online]. Available: https://www.ics.uci.edu/~corps/phaseii/Weiser-Computer21stCentury-SciAm.pdf. [Accessed: 13- Oct- 2018].
+
+
