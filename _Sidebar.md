@@ -9,7 +9,7 @@
 #### Interviews
 * [Interview Questions](Interview-Questions)
 * [Interview One](Interview-One) 
-* [Interview One](Interview-Two)
+* [Interview Two](Interview-Two)
 
 ***
 ### Work Progress
