@@ -77,8 +77,9 @@ As stated above, the technology does not distract the user, it is only used at t
 
 
 
+###References:
 
-References
+
 [1]L. Chaplin and D. John, "Growing up in a Material World: Age Differences in Materialism in Children and Adolescents", Journal of Consumer Research, vol. 34, no. 4, pp. 480-493, 2007.
 
 [2]E. Ekeland, "Can exercise improve self esteem in children and young people? A systematic review of randomised controlled trials * Commentary", British Journal of Sports Medicine, vol. 39, no. 11, pp. 792-798, 2005.
