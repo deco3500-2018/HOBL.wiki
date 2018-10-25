@@ -1,3 +1,6 @@
+## Design Notes
+These sprites were created using the online sprite editing tool Piskel. The 8-Bit theme was chosen as it allows simple, non-threatening looking characters to be created which are highly suited to the 6-9 years old target age group. Simple animations were implemented to make the creature more real, allowing the child to better identify with and become emotionally attached. For future development, more monsters are planned with more than 4 evolutions with addition colour options.
+
 ### Green Monster Egg
 ![](https://i.imgur.com/qLay6e3.gif)
 ### Green Half Hatched Monster
