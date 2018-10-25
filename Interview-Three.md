@@ -15,7 +15,8 @@ When their peers are involved and enjoying themselves, students seem more entice
 #### Are they happy playing alone or do they like to have friends playing with them?
 Depending on the student. Majority of students play in larger social groups, whilst others enjoy the solitude of individual time working on their reading, or school projects. 
 
-#### What kind of action they do when they met their friends? Handshake? High-Five? Hug? Slap on the shoulder? A lot of the students I have noticed will run up to their friends and give each other a hug, a touch on the arm or jump in their friends faces to gain attention
+#### What kind of action they do when they met their friends? Handshake? High-Five? Hug? Slap on the shoulder? 
+A lot of the students I have noticed will run up to their friends and give each other a hug, a touch on the arm or jump in their friends faces to gain attention
 
 #### If some sort of physical interaction was to be encouraged when meeting each other what would you recommend?  
 
