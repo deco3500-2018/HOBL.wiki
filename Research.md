@@ -77,7 +77,7 @@ As stated above, the technology does not distract the user, it is only used at t
 
 
 
-###References:
+### References:
 
 
 [1]L. Chaplin and D. John, "Growing up in a Material World: Age Differences in Materialism in Children and Adolescents", Journal of Consumer Research, vol. 34, no. 4, pp. 480-493, 2007.
