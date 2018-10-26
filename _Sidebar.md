@@ -1,9 +1,18 @@
 ***
 ### The Wiki
 * [Home](Home)
+
+***
+### Work Progress
+* [Overall Process](Overall-Process)
 * [Research](Research)
 * [Design Brainstorm](Design-Brainstorm)
+* [Workflow Diagram](Workflow-Diagram)
+* [Sprite Design](Sprite-Design)
 * [Prototyping Process](Prototyping-Process)
+* [Stand Up Summary's](Stand-Up-summary)
+* [Individual Contribution](Individual-Contribution)
+* [Showcase Night Reflection & Feedback](Showcase-Night-Reflection-&-Feedback)
 
 ***
 ### Data Collection
@@ -18,14 +27,6 @@
 * [Child Testing Session Three](Child-Testing-Session-Three)
 * [Child Testing Session Four](Child-Testing-Session-Four)
 
-***
-### Work Progress
-* [Overall Process](Overall-Process)
-* [Workflow Diagram](Workflow-Diagram)
-* [Sprite Design](Sprite-Design)
-* [Stand Up Summary's](Stand-Up-summary)
-* [Showcase Night Reflection & Feedback](Showcase-Night-Reflection-&-Feedback)
-* [Individual Contribution](Individual-Contribution)
 
 
 
