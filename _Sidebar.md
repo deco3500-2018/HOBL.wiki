@@ -22,8 +22,7 @@
 * [Overall Process](Overall-Process)
 * [Workflow Diagram](Workflow-Diagram)
 * [Sprite Design](Sprite-Design)
-* [Stand Up One Summary](Stand-Up-One)
-* [Stand Up Two Summary](Stand-Up-Two)
+* [Stand Up Summary's](Stand-Up-summary)
 * [Showcase Night Reflection & Feedback](Showcase-Night-Reflection-&-Feedback)
 
 
