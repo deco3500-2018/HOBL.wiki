@@ -43,5 +43,5 @@ Would you like to look after a monster? (make it clear that they don’t actuall
 Can you try and put an accessory onto the monster?
 Let them try to do it 
 * Was that easy or hard?
-* Can you choose an egg and find out how much strength the monster has?
+* Can you choose an egg and find out how much the monster weighs?
 * Do you like the look of the accessory/accessories?
