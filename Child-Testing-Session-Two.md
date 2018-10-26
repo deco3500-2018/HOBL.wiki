@@ -46,7 +46,7 @@ Made the participant wear the watch while doing their regular activity
 No
 
 #### Application Session:
-Show the participant the application, ask if they would like to ask any questions, make sure they understand what they are looking at. Ask them to rate how happy you are before and after exercising. 
+Showed the participant the application, asked if they would like to ask any questions, made sure they understood what they were looking at.
 
 * **On a scale of 1 - 10 how happy are you?**
 8
