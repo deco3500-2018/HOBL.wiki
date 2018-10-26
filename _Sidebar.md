@@ -8,9 +8,9 @@
 ### Data Collection
 #### Interviews
 * [Interview Questions](Interview-Questions)
-* [Teaching Staff Interview One](Interview-One) 
-* [Teaching Staff Interview Two](Interview-Two)
-* [Teaching Staff Interview Three](Interview-Three)
+* [Teaching Staff Interview One](Teaching-Interview-One) 
+* [Teaching Staff Interview Two](Teaching-Interview-Two)
+* [Teaching Staff Interview Three](Teaching-Interview-Three)
 
 ***
 ### Work Progress
