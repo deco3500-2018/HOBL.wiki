@@ -1,5 +1,6 @@
-# Ionic 3 Framework
-The prototype that we made is developed using the Ionic 3 framework to simulate the user interface of a wearable.
+# The Prototyping Process
+
+The prototype that we made is developed using the Ionic 3 framework to and is simulating the interface of a wearable.
 
 ## What is Ionic 3 Framework
 
