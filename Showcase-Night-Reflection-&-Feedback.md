@@ -5,6 +5,9 @@ During the showcase night, several feedbacks was given that will help us on furt
 * Different mini-games to be added for each evolution
 * Different expression of monster for each stage of hunger/ activeness
 
+## Monstero Poster
+![monstero](https://github.com/deco3500-2018/HOBL/blob/master/Monstero_Poster.jpg)
+
 ## Prototype of the wearable game
 
 ![monstero](https://github.com/deco3500-2018/HOBL/blob/master/egg.jpg)
