@@ -17,4 +17,8 @@
 * [Overall Process](Overall-Process)
 * [Workflow Diagram](Workflow-Diagram)
 * [Sprite Design](Sprite-Design)
+* [Stand Up One Summary](Stand-Up-One)
+* [Stand Up Two Summary](Stand-Up-Two)
+
+
 
