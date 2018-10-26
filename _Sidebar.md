@@ -3,6 +3,7 @@
 * [Home](Home)
 * [Research](Research)
 * [Design Brainstorm](Design-Brainstorm)
+* [Technology Used] (Technology-used)
 
 ***
 ### Data Collection
