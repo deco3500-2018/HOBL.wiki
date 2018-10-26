@@ -7,5 +7,6 @@ The Ionic 3 framework is an open source SDK that allows developers to build a hy
 
 ## Why are we using Ionic 3 Framework
 
-The reason we are using the Ionic 3 framework to develop our prototype is that it supports multi-platform development. Using Ionic 3, the same source code can work on both Android and iOS.  This saves times from having to code twice for the same functionalities. This also means that future maintenance and development will be easier as the developers only need to maintain one set of code instead of multiple sets of code. However, by choosing to use Ionic, it means that the application’s performance will not be as great as native code. Nevertheless, as our application does not require high performance, by using Ionic, the app will still run smoothly.
+The reason we are using the Ionic 3 framework to develop our prototype is that we are familiar with the existing web technologies so it will be easier for us to get a head start with the framework. This also means that future maintenance and development will be easier as this is an easier type of code based.  However, by choosing to use Ionic, it means that the application’s performance will not be as great as native code. Nevertheless, as our application does not require high performance, by using Ionic, the app will still run smoothly.
+
 
