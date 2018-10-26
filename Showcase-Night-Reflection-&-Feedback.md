@@ -4,6 +4,9 @@ During the showcase night, several feedbacks was given that will help us on furt
 * More prominent button on the menu bar so that it is easier to understand for the children. 
 * Different mini-games to be added for each evolution
 * Different expression of monster for each stage of hunger/ activeness
+
+#Prototype of the wearable game
+
 ![monstero](https://github.com/deco3500-2018/HOBL/blob/master/egg.jpg)
 ![monstero](https://github.com/deco3500-2018/HOBL/blob/master/monster_withHat.jpg)
 ![monstero](https://github.com/deco3500-2018/HOBL/blob/master/accessories.jpg)
