@@ -18,21 +18,6 @@ Depending on the student. Majority of students play in larger social groups, whi
 #### What kind of action they do when they met their friends? Handshake? High-Five? Hug? Slap on the shoulder? 
 A lot of the students I have noticed will run up to their friends and give each other a hug, a touch on the arm or jump in their friends faces to gain attention
 
-#### If some sort of physical interaction was to be encouraged when meeting each other what would you recommend?  
 
-#### Are children competitive? How would you promote them to work together rather than competing against each other?
 
-#### Should games force low self esteem kids to interact with other kids ?
-
-#### Are there any ways kids interact together that adults don’t do?
-
-#### When do kids like to be alone/ be accompanied?
-
-#### What makes them happy?
-
-#### What do kids find cool?
-
-#### What do they bring to the playground?
-
-#### Is there any games that kids really enjoy? (Digital or physical)
 
