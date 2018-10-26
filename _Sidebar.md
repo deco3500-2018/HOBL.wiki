@@ -15,6 +15,7 @@
 * [Child Testing Session One](Child-Testing-Session-One)
 * [Child Testing Session Two](Child-Testing-Session-Two)
 * [Child Testing Session Three](Child-Testing-Session-Three)
+* [Child Testing Session Four](Child-Testing-Session-Four)
 
 ***
 ### Work Progress
