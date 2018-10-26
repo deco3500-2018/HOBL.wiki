@@ -20,6 +20,7 @@
 * [Sprite Design](Sprite-Design)
 * [Stand Up One Summary](Stand-Up-One)
 * [Stand Up Two Summary](Stand-Up-Two)
+* [Showcase Night Reflection & Feedback](Showcase-Night-Reflection-&-Feedback)
 
 
 
