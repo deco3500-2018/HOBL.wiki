@@ -63,4 +63,4 @@ It is okay but it will be easier if I know how to do it at first
 I would like more accessories
 
 #### Evaluation;
-Generally, he thinks that monstero is cool as the monsters are cute, but he start asking is there any other games once he finishes with all the evolution. It would be better to include mini-games to attract them more to the game and more interesting accessories to be added so that they will be motivated to make games. 
+Generally, he thinks that monstero is cool as the monsters are cute, but he start asking is there any other games once he finishes with all the evolution. It would be better to include mini-games to attract them more to the game and more interesting accessories to be added so that they will be motivated to play the games. 
