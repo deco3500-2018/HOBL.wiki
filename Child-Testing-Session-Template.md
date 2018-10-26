@@ -36,7 +36,7 @@ Ask Questions:
 
 
 #### Application Session:
-Show the participant the application, ask if they would like to ask any questions, make sure they understand what they are looking at.
+Show the participant the application, ask if they would like to ask any questions, make sure they understand what they are looking at. Ask them to rate how happy you are before and after exercising. 
 
 Do you like the look of the monsters/do the monsters look cool?
 Would you like to look after a monster? (make it clear that they don’t actually get to)
