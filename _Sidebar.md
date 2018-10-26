@@ -14,6 +14,7 @@
 
 ***
 ### Work Progress
-* [Workflow Diagram](Workflow-Diagram)
 * [Overall Process](Overall-Process)
+* [Workflow Diagram](Workflow-Diagram)
+* [Sprite Design](Sprite-Design)
 
