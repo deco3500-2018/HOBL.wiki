@@ -25,6 +25,7 @@
 * [Sprite Design](Sprite-Design)
 * [Stand Up Summary's](Stand-Up-summary)
 * [Showcase Night Reflection & Feedback](Showcase-Night-Reflection-&-Feedback)
+* [Individual Contribution](Individual-Contribution)
 
 
 
