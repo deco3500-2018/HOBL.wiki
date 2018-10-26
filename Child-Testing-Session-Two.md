@@ -66,3 +66,7 @@ Yes
 #### Extra notes: 
 Didn’t know how to navigate between pages
 Wasn’t engaged/didn’t understand stats
+
+
+#### Evaluation:
+Generally, she likes the monster but she wishes to have a pink monster. So, a selection of a variety of monster should be given at the start so that they can choose the colour of the monsters they like and this will motivate them more to take care of their monster and exercise as they want to grow the monster. The accessories part is also interesting as she likes to doll the monster, so having friends to unlock more accessories part will attracts them in taking care of their monsters.
