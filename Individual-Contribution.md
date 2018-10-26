@@ -9,6 +9,6 @@ Jason had acted as the primary designer for the monsters that is being used by o
 **Alan Brown** Bachelor in Information Technology
 Alan had been the primary researcher to research about the opportunities we have on developing our prototype as well as designing the workflow for us to follow on while making the prototype. He had also done up the write up for the content of the poster before Jason put it into our poster. 
 
-**Harrison Lucas*** Bachelor in Information Technology
+**Harrison Lucas** Bachelor in Information Technology
 Harrison primarily focused on user testing and the prototype creation. He conducted all of our teacher interviews as well as two child interviews. He created a minimum viable product for us to test that involved a simple monster that involved when the phone detected movement and then received help to implement the rest of the features to a high standard. 
 
